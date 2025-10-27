@@ -1,25 +1,55 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VaniTurismo</title>
+    <title>Vani Turismo</title>
+    
+    <!-- REMIX ICONS -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+    <!-- NAVBAR -->
     <nav class="navbar">
         <div class="logo">
             <h1>Vani Turismo</h1>
         </div>
-
+        
         <ul class="navmenu">
-           <li><a href="#home">Pagina Inicial</a></li>
-           <li><a href="#sobre">Sobre</a></li>
-           <li><a href="#destinos">Destinos</a></li>
-           <li><a href="#viagens">Nossas Viagens</a></li>
-           <li><a href="#av2aliacoes">Avaliações</a></li>
-           <li><a href="#contato">Contato</a></li>
+            <li><a href="#home">Pagina Inicial</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#destinos">Destinos</a></li>
+            <li><a href="#viagens">Nossas Viagens</a></li>
+            <li><a href="#avaliacoes">Avaliações</a></li>
+            <li><a href="#contato">Contato</a></li>
         </ul>
+        
+        <div class="menu-icon">
+            <i class="ri-menu-fill"></i>
+        </div>
     </nav>
+
+    <!-- HERO SECTION COM IMAGEM DE FUNDO -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <img id="heroImage" src="assets/images/inicio.jpg" alt="Viagem e aventura">
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-subtitle">ELEVE SUA JORNADA DE VIAGEM</span>
+                <h1 class="hero-title">Experimente A Magia<br>Da <span class="text-highlight">Aventura!</span></h1>
+                <button class="hero-btn" id="changeImageBtn">VAMOS NESSA?</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
 </body>
 </html>
